@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "C:\\Users\\dsalaash\\Desktop\\PLP\\Full stack\\taskflow\\taskflow-pro\\backend\\logs\\.09ceea27dd5950a495b34e359ec9aaf3ff43d605-audit.json",
+    "files": [
+        {
+            "date": 1763286187357,
+            "name": "C:\\Users\\dsalaash\\Desktop\\PLP\\Full stack\\taskflow\\taskflow-pro\\backend\\logs\\error-2025-11-16.log",
+            "hash": "ff81d0e0d98117bc6dec8e7bd9892ad53e9cce51fa3b26dc488e8dee4651e97e"
+        }
+    ],
+    "hashType": "sha256"
+}
